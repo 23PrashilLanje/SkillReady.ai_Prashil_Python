@@ -57,4 +57,21 @@
 
 
 
-# sir code for 
+# QUE FIND LARGEST , SEC LARGEST , THIRD LARGEST
+# sir code for THIS
+
+
+list = [1,4,3,2,5,7,8,6]
+largest = 0
+secondlargest = 0
+thirdlargest = 0 
+
+for i in list:
+    if i > largest:
+        secondlargest = largest
+        largest = i
+    
+
+  
+print(largest)
+print("second largest" , secondlargest)
