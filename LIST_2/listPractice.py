@@ -11,14 +11,50 @@
 # list = [1,2,3,4,5]
 # masterr indexing emans left to right traverse
 
-# leetcode two sum problem
+
+# LEETCODE TWO SUM  problem
 
 # input nums = [2,7,11,15] , target = 9
 #output :[0,1]
 
-target = 9
-list = [2,7,11,15]
-for i in range(len(list)):
-    for j in range(i+1,len(list)):
-        if list[i] + list[j] == target:
-            print(i,j)  # 0 1
+# target = 9
+# list = [2,7,11,15]
+# for i in range(len(list)):
+#     for j in range(i+1,len(list)):
+#         if list[i] + list[j] == target:
+#             print(i,j)  # 0 1
+
+
+
+
+
+# num = [10,20,30,40,50,60]
+# largest = 0
+# secondlargest = 0
+# for i in num:
+#     if i > largest:
+
+
+# QUE FIND LARGEST , SEC LARGEST , THIRD LARGEST
+
+# list = [1,2,3,4,5]
+# largest = list[0]
+# secondlargest = 0
+# thirdlargest = 0
+
+# for i in list:
+#     if i > largest:
+#         largest = i
+# for i in list:
+#     if i < largest and i > secondlargest:
+#         secondlargest = i
+# for i in list:
+#     if i < secondlargest and i > thirdlargest:
+#         thirdlargest = i
+# print("largest" , largest)
+# print("secondlargest", secondlargest)        
+# print("thirdlargest", thirdlargest)        
+
+
+
+# sir code for 
