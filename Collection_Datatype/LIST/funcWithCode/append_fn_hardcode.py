@@ -1,3 +1,4 @@
+# append function logic code
 # 1st Approach
 
 # list = [1,2,3,4]
