@@ -22,11 +22,18 @@
 
 
 
-list2=[2,3,4,7,8,1]
-#find the any two elements which sum is 10 7+3=10
-#2+8=10
+# list2=[2,3,4,7,8,1]
+# #find the any two elements which sum is 10 7+3=10
+# #2+8=10
 
-for i in list2:
-    for j in list2:
-        if i + j == 10:
-            print(i ,j , "=", "10")
+# for i in list2:
+#     for j in list2:
+#         if i + j == 10:
+#             print(i ,j , "=", "10")
+
+
+for i in range(1,11,2):
+    if i % 2 ==0:
+        print(i,"even")
+    else:
+        print(i,"odd")
