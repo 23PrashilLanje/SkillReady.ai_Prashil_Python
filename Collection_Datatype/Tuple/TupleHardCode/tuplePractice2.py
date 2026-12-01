@@ -43,3 +43,9 @@ tuple = (10,20,30,20,30,20,20)
 tuple1 =("c","c++","java","python")
 for i in tuple1:
     print(i)
+
+
+for index,tuple1 in enumerate(tuple1):
+    print(index,tuple1) # ye dono variable hai
+    #   enumerate print all value ek sath , jaise ki index and uska data
+    
