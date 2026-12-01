@@ -49,18 +49,18 @@
 
 ## find the largest number with index position ###
 
-numbers = (15, 62, 8, 91, 34, 50)
+# numbers = (15, 62, 8, 91, 34, 50)
 
 # print(max(numbers))
 # print(numbers.index(91))
 
-highest = 0
-index = 0
+# highest = 0
+# index = 0
 
-for i in range(len(numbers)):
-    if numbers[i] > highest:
-        highest = numbers[i]
-        index = i
+# for i in range(len(numbers)):
+#     if numbers[i] > highest:
+#         highest = numbers[i]
+#         index = i
 
-print(highest)
-print(index)
+# print(highest)
+# print(index)

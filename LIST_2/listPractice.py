@@ -37,41 +37,39 @@
 
 # QUE FIND LARGEST , SEC LARGEST , THIRD LARGEST
 
-# list = [1,2,3,4,5]
-# largest = list[0]
-# secondlargest = 0
-# thirdlargest = 0
-
-# for i in list:
-#     if i > largest:
-#         largest = i
-# for i in list:
-#     if i < largest and i > secondlargest:
-#         secondlargest = i
-# for i in list:
-#     if i < secondlargest and i > thirdlargest:
-#         thirdlargest = i
-# print("largest" , largest)
-# print("secondlargest", secondlargest)        
-# print("thirdlargest", thirdlargest)        
-
-
-
-# QUE FIND LARGEST , SEC LARGEST , THIRD LARGEST
-# sir code for THIS
-
-
-list = [1,4,3,2,5,7,8,6]
-largest = 0
+list = [1,2,3,4,5]
+largest = list[0]
 secondlargest = 0
-thirdlargest = 0 
+thirdlargest = 0
 
 for i in list:
     if i > largest:
-        secondlargest = largest
         largest = i
-    
+for i in list:
+    if i < largest and i > secondlargest:
+        secondlargest = i
+for i in list:
+    if i < secondlargest and i > thirdlargest:
+        thirdlargest = i
+print("largest" , largest)
+print("secondlargest", secondlargest)        
+print("thirdlargest", thirdlargest)        
 
+
+
+# QUE FIND LARGEST , SEC LARGEST , 
+# sir code for THIS
+
+
+# list = [1,4,3,2,5,7,8,6]
+# largest = 0
+# secondlargest = 0
+# thirdlargest = 0 
+
+# for i in list:
+#     if i > largest:
+#         secondlargest = largest
+#         largest = i
   
-print(largest)
-print("second largest" , secondlargest)
+# print(largest)
+# print("second largest" , secondlargest)
