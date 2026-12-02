@@ -1,7 +1,7 @@
 # date 30 november
 
-# fruits = ["apple", "banana","mango"]
-# print(fruits[0])
+fruits = ["apple", "banana","mango"]
+print(fruits[1])
 
 # a =[5,10,15]
 # a[0] = 100 # 0 index pe 100 add kro
@@ -37,23 +37,23 @@
 
 # QUE FIND LARGEST , SEC LARGEST , THIRD LARGEST
 
-list = [1,2,3,4,5]
-largest = list[0]
-secondlargest = 0
-thirdlargest = 0
+# list = [1,2,3,4,5]
+# largest = list[0]
+# secondlargest = 0
+# thirdlargest = 0
 
-for i in list:
-    if i > largest:
-        largest = i
-for i in list:
-    if i < largest and i > secondlargest:
-        secondlargest = i
-for i in list:
-    if i < secondlargest and i > thirdlargest:
-        thirdlargest = i
-print("largest" , largest)
-print("secondlargest", secondlargest)        
-print("thirdlargest", thirdlargest)        
+# for i in list:
+#     if i > largest:
+#         largest = i
+# for i in list:
+#     if i < largest and i > secondlargest:
+#         secondlargest = i
+# for i in list:
+#     if i < secondlargest and i > thirdlargest:
+#         thirdlargest = i
+# print("largest" , largest)
+# print("secondlargest", secondlargest)        
+# print("thirdlargest", thirdlargest)        
 
 
 
