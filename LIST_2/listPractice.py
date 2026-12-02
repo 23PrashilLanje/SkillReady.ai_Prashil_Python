@@ -1,7 +1,7 @@
 # date 30 november
 
-fruits = ["apple", "banana","mango"]
-print(fruits[1])
+# fruits = ["apple", "banana","mango"]
+# print(fruits[1])
 
 # a =[5,10,15]
 # a[0] = 100 # 0 index pe 100 add kro
@@ -73,3 +73,27 @@ print(fruits[1])
   
 # print(largest)
 # print("second largest" , secondlargest)
+
+###############################
+
+list = [10,20,30,40,50,60]
+#find largest and second largest element in list with example
+
+
+numbers = [10, 20, 30, 40, 50, 60]
+
+largest = float('-inf')
+second_largest = float('-inf')
+
+for i in numbers:
+
+    if i > largest:
+        second_largest = largest
+        largest = i
+
+    elif i > second_largest and i != largest:
+        second_largest = i
+
+print("Largest:", largest)
+print("Second largest:", second_largest)
+
