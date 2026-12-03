@@ -7,3 +7,11 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 numbers = [10, 20, 30, 40, 50, 20, 30]
 numbers.append(60)
 print(numbers)
+# op [10, 20, 30, 40, 50, 20, 30, 60]
+
+
+# extend() – Add multiple elements
+numbers = [10, 20, 30, 40, 50, 20, 30]
+numbers.extend([70,80])
+print(numbers)
+# op [10, 20, 30, 40, 50, 20, 30, 70, 80]
