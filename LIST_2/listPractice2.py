@@ -13,5 +13,5 @@ print(numbers)
 # extend() – Add multiple elements
 numbers = [10, 20, 30, 40, 50, 20, 30]
 numbers.extend([70,80])
-print(numbers)
+print(numbers[8])
 # op [10, 20, 30, 40, 50, 20, 30, 70, 80]
