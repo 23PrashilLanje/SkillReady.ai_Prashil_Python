@@ -4,10 +4,10 @@
 numbers = [10, 20, 30, 40, 50, 20, 30]
 
 # append() Add one element at the end
-# numbers = [10, 20, 30, 40, 50, 20, 30]
-# numbers.append(60)
-# print(numbers)
-# # op [10, 20, 30, 40, 50, 20, 30, 60]
+numbers = [10, 20, 30, 40, 50, 20, 30]
+numbers.append([60,70])
+print(numbers[7])
+# op [10, 20, 30, 40, 50, 20, 30, 60]
 
 
 # extend() – Add multiple elements
@@ -18,6 +18,6 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 
 # insert() – Add an element at a particular position
-numbers = [10, 20, 30, 40, 50, 20, 30]
-numbers.insert(2,100)
-print(numbers)
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# numbers.insert(2,100)
+# print(numbers)

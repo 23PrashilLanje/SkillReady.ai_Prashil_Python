@@ -53,16 +53,35 @@
 
 a = {1,2,3,4,5,6,7,8}
 b = {4,5,6,7,8,9,10}
-data = a.union(b)
-print(data)
-print(a | b) # union operator se
+# data = a.union(b)
+# print(data)
+# print(a | b) # union operator se
 
-data = a.intersection(b) 
-print("INTERSECTON =",data)
-print("And operator:" , a & b) # and operator se
-# op - INTERSECTON = {4, 5, 6, 7, 8}
+# data = a.intersection(b) 
+# print("INTERSECTON =",data)
+# print("And operator:" , a & b) # and operator se
+# # op - INTERSECTON = {4, 5, 6, 7, 8}
 
-print(a.difference(b))
+# print(a.difference(b))
 # {1, 2, 3}
-print(b.difference(a))
+
+# reverse difference AISA BHI KR SAKTE HAI
+# print(a-b)  # {1, 2, 3}
+# print(b-a)  # {9, 10}
+
+# print(b.difference(a))
 # {9, 10}
+
+a = {1,2,3,4,5,6,7,8}
+b = {4,5,6,7,8,9,10}
+
+# symmetric difference
+#temove common elements
+
+data =a.symmetric_difference(b)
+print(data)
+# common lo delete kr dega baki print
+# {1, 2, 3, 9, 10}
+print(a ^ b)    # operator se 
+# {1, 2, 3, 9, 10}
+# 
