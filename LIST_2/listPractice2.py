@@ -2,6 +2,7 @@
 # ALL METHODS AND FUNCTION OF LIST
 
 numbers = [10, 20, 30, 40, 50, 20, 30]
+# A - adding elements
 
 # 1. append() Add one element at the end
 # numbers = [10, 20, 30, 40, 50, 20, 30]
@@ -23,6 +24,7 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # print(numbers)
 # # op -[10, 20, 100, 30, 40, 50, 20, 30]
 
+# B removing elements
 
 # 4. remove() – Remove a particular value
 # numbers = [10, 20, 30, 40, 50, 20, 30]
@@ -32,7 +34,19 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 
 # 5. pop() – Remove an element using its index
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# numbers.pop(2)
+# print(numbers)
+# # op- [10, 20, 40, 50, 20, 30]
+
+
+# 6. clear() – Remove all elements
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# numbers.clear()
+# print(numbers)
+# # op - []
+
+# C. Searching and counting
+# 7. index() – Find the position of an element
 numbers = [10, 20, 30, 40, 50, 20, 30]
-numbers.pop(2)
-print(numbers)
-# op- [10, 20, 40, 50, 20, 30]
+print(numbers.index(30))
