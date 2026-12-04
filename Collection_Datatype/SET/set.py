@@ -1,3 +1,12 @@
-s ={10,20,30}
-removed = s.pop()
-print(removed)
+ # DATE 4 DECEMBER 2026 
+# set ek built data structure hai
+# A SET IS UNORDERED,MUTABLE COLLECTION OF UNIQUE ELEMENTS
+# IT NOT ALLOWS DUPLICATE VALUES AND SUPPORT 
+# MATHS OPERATION SUCH AS - UNION , INTERSECTION , DIFFERENCE , SYMMETRIC DIFFERENCE
+
+# HOW TO CREATE SET ? {} , SET()
+
+s ={1,2,3,4,5}
+print(s)
+s = set([10,20,30,3,4,5,6])
+print(s)
