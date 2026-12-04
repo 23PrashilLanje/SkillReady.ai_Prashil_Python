@@ -3,21 +3,36 @@
 
 numbers = [10, 20, 30, 40, 50, 20, 30]
 
-# append() Add one element at the end
-numbers = [10, 20, 30, 40, 50, 20, 30]
-numbers.append([60,70])
-print(numbers[7])
-# op [10, 20, 30, 40, 50, 20, 30, 60]
+# 1. append() Add one element at the end
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# numbers.append(60)
+# print(numbers)
+# # op [10, 20, 30, 40, 50, 20, 30, 60]
 
 
-# extend() – Add multiple elements
+# 2. extend() – Add multiple elements
 # numbers = [10, 20, 30, 40, 50, 20, 30]
 # numbers.extend([70,80])
 # print(numbers)
 # # op [10, 20, 30, 40, 50, 20, 30, 70, 80]
 
 
-# insert() – Add an element at a particular position
+# 3. insert() – Add an element at a particular position
 # numbers = [10, 20, 30, 40, 50, 20, 30]
 # numbers.insert(2,100)
 # print(numbers)
+# # op -[10, 20, 100, 30, 40, 50, 20, 30]
+
+
+# 4. remove() – Remove a particular value
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# numbers.remove(20)
+# print(numbers)
+# # op- [10, 30, 40, 50, 20, 30]
+
+
+# 5. pop() – Remove an element using its index
+numbers = [10, 20, 30, 40, 50, 20, 30]
+numbers.pop(2)
+print(numbers)
+# op- [10, 20, 40, 50, 20, 30]
