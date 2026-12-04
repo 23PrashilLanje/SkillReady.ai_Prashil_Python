@@ -13,9 +13,9 @@
 
 # remove method in SET
 
-set1 = {1,2,3,4,5,6,7}
-set1.remove(3)
-print(set1)
+# set1 = {1,2,3,4,5,6,7}
+# set1.remove(3)
+# print(set1)
 # {1, 2, 4, 5, 6, 7}
 # the remove methid is used to delete a specific element
 
@@ -26,11 +26,20 @@ print(set1)
 # print(set1)
 
 # pop () METHOD
-data = set1.pop()
-print("which element removed : ", data)
-print(set1)
+# data = set1.pop()
+# print("which element removed : ", data)
+# print(set1)
 
 # clear() METHOD
-set1.clear()
-print(set1)
-# op- set()
+# set1.clear()
+# print(set1)
+# # op- set()
+
+# copy() METHOD shallow copy
+
+s1={1,2,3}
+s2 = s1.copy()
+print(s2)
+s2.add(40)
+print(s1)
+print(s2)
