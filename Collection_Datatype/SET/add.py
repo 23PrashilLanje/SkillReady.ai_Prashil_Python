@@ -29,3 +29,8 @@ print(set1)
 data = set1.pop()
 print("which element removed : ", data)
 print(set1)
+
+# clear() METHOD
+set1.clear()
+print(set1)
+# op- set()
