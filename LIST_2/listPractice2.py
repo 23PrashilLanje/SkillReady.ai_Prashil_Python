@@ -62,6 +62,16 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # D. Sorting and reversing
 
 # 9. sort() – Arrange elements in ascending order
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# numbers.sort()
+# print(numbers)
+
+# # For descending order:
+# numbers.sort(reverse=True)
+# print(numbers)
+
+# 10. reverse() – Reverse the current order
 numbers = [10, 20, 30, 40, 50, 20, 30]
-numbers.sort()
+numbers.reverse()
 print(numbers)
+# op- [30, 20, 50, 40, 30, 20, 10]
