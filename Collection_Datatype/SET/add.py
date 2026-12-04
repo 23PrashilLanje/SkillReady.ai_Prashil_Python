@@ -37,9 +37,14 @@
 
 # copy() METHOD shallow copy
 
-s1={1,2,3}
-s2 = s1.copy()
-print(s2)
-s2.add(40)
-print(s1)
-print(s2)
+# s1={1,2,3}
+# s2 = s1.copy()
+# print(s2)    # {1, 2, 3}
+# s2.add(40)   
+# print(s1)    # {1, 2, 3}
+# print(s2)    # {40, 1, 2, 3}
+
+a = {1,2,3,4,5,6,7,8}
+b = {4,5,6,7,8,9,10}
+data = a.union(b)
+print(data)
