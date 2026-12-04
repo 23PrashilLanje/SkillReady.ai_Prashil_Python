@@ -44,8 +44,18 @@
 # print(s1)    # {1, 2, 3}
 # print(s2)    # {40, 1, 2, 3}
 
+
+# SET MATHEMATICAL OPERATION
+# UNION , INTERSECTION 
+
+
+
 a = {1,2,3,4,5,6,7,8}
 b = {4,5,6,7,8,9,10}
 data = a.union(b)
 print(data)
 print(a | b) # union operator
+
+data = a.intersection(b) 
+print("INTERSECTON =",data)
+# op - INTERSECTON = {4, 5, 6, 7, 8}
