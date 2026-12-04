@@ -71,7 +71,16 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # print(numbers)
 
 # 10. reverse() – Reverse the current order
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# numbers.reverse()
+# print(numbers)
+# # op- [30, 20, 50, 40, 30, 20, 10]
+
+
+# 11. copy() – Create a separate copy of the list
 numbers = [10, 20, 30, 40, 50, 20, 30]
-numbers.reverse()
+new_numbers = numbers.copy()
+new_numbers.append(100)
+
 print(numbers)
-# op- [30, 20, 50, 40, 30, 20, 10]
+print(new_numbers)
