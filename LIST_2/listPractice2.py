@@ -48,5 +48,20 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 # C. Searching and counting
 # 7. index() – Find the position of an element
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# print(numbers.index(30))
+# # 2 / Why 2? Because the first occurrence of 30 is at index 2.
+
+
+# 8. count() – Count how many times a value occurs
 numbers = [10, 20, 30, 40, 50, 20, 30]
-print(numbers.index(30))
+print(numbers.count(20))
+# op- 2
+
+
+# D. Sorting and reversing
+
+# 9. sort() – Arrange elements in ascending order
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# numbers.sort()
+# print(numbers)
