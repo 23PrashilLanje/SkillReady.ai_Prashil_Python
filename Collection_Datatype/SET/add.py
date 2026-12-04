@@ -46,7 +46,8 @@
 
 
 # SET MATHEMATICAL OPERATION
-# UNION , INTERSECTION 
+# UNION - unique element 
+#  INTERSECTION - common elements
 
 
 
@@ -54,8 +55,9 @@ a = {1,2,3,4,5,6,7,8}
 b = {4,5,6,7,8,9,10}
 data = a.union(b)
 print(data)
-print(a | b) # union operator
+print(a | b) # union operator se
 
 data = a.intersection(b) 
 print("INTERSECTON =",data)
+print("And operator:" , a & b) # and operator se
 # op - INTERSECTON = {4, 5, 6, 7, 8}
