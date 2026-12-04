@@ -12,6 +12,7 @@
 # # this combined 2 set {1, 2, 3, 4, 5, 6, 7, 8}
 
 # remove method in SET
+
 set1 = {1,2,3,4,5,6,7}
 set1.remove(3)
 print(set1)
@@ -21,5 +22,10 @@ print(set1)
 # set1.remove(20)
 # print(set1) # shows keyerror : 20
 
-set1.discard(4) # error not show if not present 
+# set1.discard(4) # error not show if not present 
+# print(set1)
+
+# pop () METHOD
+data = set1.pop()
+print("which element removed : ", data)
 print(set1)
