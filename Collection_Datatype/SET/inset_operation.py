@@ -8,8 +8,16 @@
 
 a = {1,2,3}
 a |= {4,5}
-print(a)
+print(a)  # {1, 2, 3, 4, 5}
 
-# like intersection
+# same like intersection
 a &={4,5,6}
-print(a)
+print(a)   # {4, 5}
+
+# same differencee
+a -={2,3,4}
+print(a) # {5}
+
+# same as symmetric difference
+a ^={1,2,3,4,5}
+print(a) # {1, 2, 3, 4}
