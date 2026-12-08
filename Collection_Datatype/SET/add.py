@@ -76,11 +76,11 @@ a = {1,2,3,4,5,6,7,8}
 b = {4,5,6,7,8,9,10}
 
 # symmetric difference
-#temove common elements
+#it remove common elements
 
 data =a.symmetric_difference(b)
 print(data)
-# common lo delete kr dega baki print
+# common ko delete kr dega baki print
 # {1, 2, 3, 9, 10}
 print(a ^ b)    # operator se 
 # {1, 2, 3, 9, 10}

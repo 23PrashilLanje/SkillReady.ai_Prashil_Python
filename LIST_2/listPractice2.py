@@ -78,9 +78,9 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 
 # 11. copy() – Create a separate copy of the list
-numbers = [10, 20, 30, 40, 50, 20, 30]
-new_numbers = numbers.copy()
-new_numbers.append(100)
+# numbers = [10, 20, 30, 40, 50, 20, 30]
+# new_numbers = numbers.copy()
+# new_numbers.append(100)
 
-print(numbers)
-print(new_numbers)
+# print(numbers)
+# print(new_numbers)
