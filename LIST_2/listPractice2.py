@@ -91,8 +91,12 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 numbers = [10, 20, 30, 40, 50, 20, 30]
 
-print(len(numbers))
-
-
+print(len(numbers))          # 7
+# print(min(numbers))        # 
+# print(max(numbers))        #
+# print(sum(numbers))        #
+# print(sorted(numbers))     #
+# print(any(numbers))        #
+# print(all(numbers))        #
 
 
