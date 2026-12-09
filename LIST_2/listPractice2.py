@@ -92,11 +92,11 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 numbers = [10, 20, 30, 40, 50, 20, 30]
 
 print(len(numbers))          # 7
-print(min(numbers))        # 10
-# print(max(numbers))        #
-# print(sum(numbers))        #
-# print(sorted(numbers))     #
-# print(any(numbers))        #
-# print(all(numbers))        #
+print(min(numbers))          # 10
+print(max(numbers))        # 50
+# print(sum(numbers))        # 
+# print(sorted(numbers))     # 
+# print(any(numbers))        # 
+# print(all(numbers))        # 
 
 
