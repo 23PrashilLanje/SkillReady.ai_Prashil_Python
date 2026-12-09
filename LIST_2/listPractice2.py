@@ -84,3 +84,15 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 # print(numbers)
 # print(new_numbers)
+
+
+# 3. Important Python built-in functions used with lists
+
+
+numbers = [10, 20, 30, 40, 50, 20, 30]
+
+print(len(numbers))
+
+
+
+
