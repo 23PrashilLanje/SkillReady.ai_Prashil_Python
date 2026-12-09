@@ -91,11 +91,11 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 numbers = [10, 20, 30, 40, 50, 20, 30]
 
-print(len(numbers))          # 7
-print(min(numbers))          # 10
-print(max(numbers))        # 50
-print(sum(numbers))        # 200
-# print(sorted(numbers))     # 
+print(len(numbers))        # 7 count how many
+print(min(numbers))        # 10 min number
+print(max(numbers))        # 50 max number
+print(sum(numbers))        # 200 addition 
+print(sorted(numbers))     # [10, 20, 20, 30, 30, 40, 50]
 # print(any(numbers))        # 
 # print(all(numbers))        # 
 
