@@ -96,7 +96,7 @@ print(min(numbers))        # 10 min number
 print(max(numbers))        # 50 max number
 print(sum(numbers))        # 200 addition 
 print(sorted(numbers))     # [10, 20, 20, 30, 30, 40, 50]
-# print(any(numbers))        # 
+print(any(numbers))        # True
 # print(all(numbers))        # 
 
 
