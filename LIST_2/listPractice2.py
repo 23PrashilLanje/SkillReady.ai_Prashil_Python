@@ -89,14 +89,20 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # 3. Important Python built-in functions used with lists
 
 
-numbers = [10, 20, 30, 40, 50, 20, 100,30]
+# numbers = [10, 20, 30, 40, 50, 20, 30]
 
-print(len(numbers))        # 7 count how many
-print(min(numbers))        # 10 min number
-print(max(numbers))        # 50 max number
-print(sum(numbers))        # 200 addition 
-print(sorted(numbers))     # [10, 20, 20, 30, 30, 40, 50]
-print(any(numbers))        # True
-print(all(numbers))        # True
+# print(len(numbers))        # 7 count how many
+# print(min(numbers))        # 10 min number
+# print(max(numbers))        # 50 max number
+# print(sum(numbers))        # 200 addition 
+# print(sorted(numbers))     # [10, 20, 20, 30, 30, 40, 50]
+# print(any(numbers))        # True
+# print(all(numbers))        # True
 
 
+
+
+numbers = [30, 10, 50, 20]
+result = sorted(numbers)
+print(result)
+print(numbers)
