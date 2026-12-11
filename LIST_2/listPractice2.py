@@ -104,8 +104,8 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 # numbers = [30, 10, 50, 20]
 # result = sorted(numbers)
-# print(result)
-# print(numbers)
+# print(result)  # [10, 20, 30, 50]
+# print(numbers) # [30, 10, 50, 20]
 
 
 # 4. Other important list operations
@@ -115,9 +115,17 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # print(30 in numbers)  # True
 # print(100 not in numbers) # True
 
-# 2. Slicing – Get a portion of a list
-numbers = [10,20,30,40,50,20,30]
-print(numbers[1:4]) # [20, 30, 40]
-print(numbers[:3])  # [10, 20, 30]
-print(numbers[2:])  # [30, 40, 50, 20, 30]
-print(numbers[:: -1]) # [30, 20, 50, 40, 30, 20, 10] reverse list
+# # 2. Slicing – Get a portion of a list
+# numbers = [10,20,30,40,50,20,30]
+# print(numbers[1:4]) # [20, 30, 40]
+# print(numbers[:3])  # [10, 20, 30]
+# print(numbers[2:])  # [30, 40, 50, 20, 30]
+# print(numbers[:: -1]) # [30, 20, 50, 40, 30, 20, 10] reverse list
+
+
+# 3. Concatenation – Join two lists
+a = [10, 20, 30]
+b = [40, 50, 60]
+c = a + b
+print(c) #[10, 20, 30, 40, 50, 60]
+
