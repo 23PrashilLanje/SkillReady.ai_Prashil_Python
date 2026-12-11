@@ -129,11 +129,16 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # c = a + b
 # print(c) #[10, 20, 30, 40, 50, 60]
 
-# 4. Repetition – Repeat a list
-numbers = [10, 20]
-print(numbers * 3)
-# [10, 20, 10, 20, 10, 20]
+# # 4. Repetition – Repeat a list
+# numbers = [10, 20]
+# print(numbers * 3)
+# # [10, 20, 10, 20, 10, 20]
 
-
-
-
+# 5. enumerate() – Get both index and value
+numbers = [10,20,30,40]
+for index,value in enumerate(numbers):
+    print(index,value)
+# 0 10
+# 1 20
+# 2 30
+# 3 40
