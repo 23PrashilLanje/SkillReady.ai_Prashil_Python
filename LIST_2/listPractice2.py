@@ -118,6 +118,6 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # 2. Slicing – Get a portion of a list
 numbers = [10,20,30,40,50,20,30]
 print(numbers[1:4]) # [20, 30, 40]
-
+print(numbers[:3])  # [10, 20, 30]
 
 
