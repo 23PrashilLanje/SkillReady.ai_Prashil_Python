@@ -113,3 +113,4 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # 1. Membership – in and not in
 numbers = [10,20,30,40,50,20,30]
 print(30 in numbers)  # True
+print(100 not in numbers) # True
