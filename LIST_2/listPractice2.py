@@ -123,9 +123,17 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # print(numbers[:: -1]) # [30, 20, 50, 40, 30, 20, 10] reverse list
 
 
-# 3. Concatenation – Join two lists
-a = [10, 20, 30]
-b = [40, 50, 60]
-c = a + b
-print(c) #[10, 20, 30, 40, 50, 60]
+# # 3. Concatenation – Join two lists
+# a = [10, 20, 30]
+# b = [40, 50, 60]
+# c = a + b
+# print(c) #[10, 20, 30, 40, 50, 60]
+
+# 4. Repetition – Repeat a list
+numbers = [10, 20]
+print(numbers * 3)
+# [10, 20, 10, 20, 10, 20]
+
+
+
 
