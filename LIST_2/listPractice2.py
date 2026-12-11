@@ -110,7 +110,14 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 # 4. Other important list operations
 
-# 1. Membership – in and not in
+# # 1. Membership – in and not in
+# numbers = [10,20,30,40,50,20,30]
+# print(30 in numbers)  # True
+# print(100 not in numbers) # True
+
+# 2. Slicing – Get a portion of a list
 numbers = [10,20,30,40,50,20,30]
-print(30 in numbers)  # True
-print(100 not in numbers) # True
+print(numbers[1:4]) # [20, 30, 40]
+
+
+
