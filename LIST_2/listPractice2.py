@@ -102,7 +102,14 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 
 
-numbers = [30, 10, 50, 20]
-result = sorted(numbers)
-print(result)
-print(numbers)
+# numbers = [30, 10, 50, 20]
+# result = sorted(numbers)
+# print(result)
+# print(numbers)
+
+
+# 4. Other important list operations
+
+# 1. Membership – in and not in
+numbers = [10,20,30,40,50,20,30]
+print(30 in numbers)  # True
