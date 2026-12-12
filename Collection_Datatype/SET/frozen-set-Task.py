@@ -8,5 +8,5 @@ print(type(b)) # <class 'frozenset'>
 
 # 1.	Create a frozenset containing the integers 10, 20, 30, 40 and 50. Print it.
 
-# a = ([20,20,30,40,50])
-# print(a)
+a = ([10,20,30,40,50])
+print(a)
