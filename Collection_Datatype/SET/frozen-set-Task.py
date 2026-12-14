@@ -14,6 +14,12 @@
 
 # 2. 	Create a frozenset from a list containing repeated numbers. Verify that duplicates are removed.
 
-numbers = [10, 20, 20, 30, 40, 40, 50]
-b = frozenset(numbers)
-print(b)
+# numbers = [10, 20, 20, 30, 40, 40, 50]
+# b = frozenset(numbers)
+# print(b)
+
+# 3.	Create a frozenset from a tuple of five city names.
+
+cities = ("nagpur","pune","hyd","mumbai","bhopal")
+a = frozenset(cities)
+print(a)
