@@ -32,8 +32,8 @@
 
 # 5.	Create an empty frozenset and display its type.
 
-empty = frozenset()
-print(type(empty))
+# empty = frozenset()
+# print(type(empty))
 
 # GPT [practice] question justt
 
@@ -49,6 +49,6 @@ print(type(empty))
 
 # GPT [practice] question justt
 
-# # 6.	Use len() to count the number of unique elements in a frozenset.
-# num = frozenset([10,20,30,10,20,40])
-# print(len(num))
+# 6.	Use len() to count the number of unique elements in a frozenset.
+num = frozenset([10,20,30,10,20,40])
+print(len(num))
