@@ -20,6 +20,6 @@
 
 # 3.	Create a frozenset from a tuple of five city names.
 
-cities = ("nagpur","pune","hyd","mumbai","bhopal")
+cities = ("Nagpur","Pune","Hyderabad","Mumbai","Bhopal")
 a = frozenset(cities)
 print(a)
