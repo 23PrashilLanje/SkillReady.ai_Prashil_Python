@@ -65,7 +65,12 @@
 
 # 9.	Create two different frozensets and print their types using type().
 
-a = frozenset([10, 20, 30, 40])
-b = frozenset([50, 60, 70, 80])
-print(type(a))
-print(type(b))
+# a = frozenset([10, 20, 30, 40])
+# b = frozenset([50, 60, 70, 80])
+# print(type(a))
+# print(type(b))
+
+# 10.	Try to access an element using an index. Observe and explain the error.
+
+num = frozenset([10,20,30,40])
+print(num[1]) # TypeError: 'frozenset' object is not subscriptable
