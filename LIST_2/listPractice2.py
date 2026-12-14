@@ -123,22 +123,22 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # print(numbers[:: -1]) # [30, 20, 50, 40, 30, 20, 10] reverse list
 
 
-# 3. Concatenation – Join two lists
-a = [10, 20, 30]
-b = [40, 50, 60]
-c = a + b
-print(c) #[10, 20, 30, 40, 50, 60]
+# # 3. Concatenation – Join two lists
+# a = [10, 20, 30]
+# b = [40, 50, 60]
+# c = a + b
+# print(c) #[10, 20, 30, 40, 50, 60]
 
 # # 4. Repetition – Repeat a list
 # numbers = [10, 20]
 # print(numbers * 3)
 # # [10, 20, 10, 20, 10, 20]
 
-# # 5. enumerate() – Get both index and value
-# numbers = [10,20,30,40]
-# for index,value in enumerate(numbers):
-#     print(index,value)
-# # 0 10
-# # 1 20
-# # 2 30
-# # 3 40
+# 5. enumerate() – Get both index and value
+numbers = [10,20,30,40]
+for index,value in enumerate(numbers):
+    print(index,value)
+# 0 10
+# 1 20
+# 2 30
+# 3 40
