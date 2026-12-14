@@ -50,5 +50,9 @@
 # GPT [practice] question justt
 
 # 6.	Use len() to count the number of unique elements in a frozenset.
-num = frozenset([10,20,30,10,20,40])
-print(len(num))
+# num = frozenset([10,20,30,10,20,40])
+# print(len(num))
+
+# 7.	Check whether the number 25 exists in a frozenset.
+num = frozenset([10,20,25,30,40])
+print(25 in num)
