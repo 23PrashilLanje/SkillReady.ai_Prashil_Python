@@ -20,6 +20,12 @@
 
 # 3.	Create a frozenset from a tuple of five city names.
 
-cities = ("Nagpur","Pune","Hyderabad","Mumbai","Bhopal")
-a = frozenset(cities)
+# cities = ("Nagpur","Pune","Hyderabad","Mumbai","Bhopal")
+# a = frozenset(cities)
+# print(a)
+
+# 4.	Create a frozenset from the string "programming" and display its unique characters.
+
+str = "programming"
+a = frozenset(str)
 print(a)
