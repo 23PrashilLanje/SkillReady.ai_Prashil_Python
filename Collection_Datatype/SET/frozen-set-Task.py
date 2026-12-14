@@ -26,6 +26,29 @@
 
 # 4.	Create a frozenset from the string "programming" and display its unique characters.
 
-str = "programming"
-a = frozenset(str)
-print(a)
+# str = "programming"
+# a = frozenset(str)
+# print(a)
+
+# 5.	Create an empty frozenset and display its type.
+
+empty = frozenset()
+print(type(empty))
+
+# GPT [practice] question justt
+
+# a = set()
+# b = frozenset()
+# c = {10}
+# d = {}
+
+# print(type(a)) # <class 'set'>
+# print(type(b)) # <class 'frozenset'>
+# print(type(c)) # <class 'set'>
+# print(type(d)) # <class 'dict'>
+
+# GPT [practice] question justt
+
+# # 6.	Use len() to count the number of unique elements in a frozenset.
+# num = frozenset([10,20,30,10,20,40])
+# print(len(num))
