@@ -59,6 +59,13 @@
 
 # 8.	Iterate through a frozenset of programming languages using a for loop.
 
-languages = frozenset(["Python", "Java", "C++", "JavaScript", "PHP"])
-for i in languages:
-    print(i)
+# languages = frozenset(["Python", "Java", "C++", "JavaScript", "PHP"])
+# for i in languages:
+#     print(i)
+
+# 9.	Create two different frozensets and print their types using type().
+
+a = frozenset([10, 20, 30, 40])
+b = frozenset([50, 60, 70, 80])
+print(type(a))
+print(type(b))
