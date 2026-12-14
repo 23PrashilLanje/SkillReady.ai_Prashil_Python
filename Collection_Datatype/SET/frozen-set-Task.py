@@ -54,5 +54,11 @@
 # print(len(num))
 
 # 7.	Check whether the number 25 exists in a frozenset.
-num = frozenset([10,20,25,30,40])
-print(25 in num)
+# num = frozenset([10,20,25,30,40])
+# print(25 in num)
+
+# 8.	Iterate through a frozenset of programming languages using a for loop.
+
+languages = frozenset(["Python", "Java", "C++", "JavaScript", "PHP"])
+for i in languages:
+    print(i)
