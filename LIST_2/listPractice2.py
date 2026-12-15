@@ -152,3 +152,6 @@ print(numbers)
 
 numbers.extend([70,80])
 print(numbers)
+
+numbers.insert(2,100)
+print(numbers)
