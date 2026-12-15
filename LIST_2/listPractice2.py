@@ -171,3 +171,4 @@ numbers = [10, 20, 30, 20, 40, 20, 50, 30]
 # 6. Calculate total sum
 
 print(len(numbers)) # 8
+print(numbers.count(20)) # 3
