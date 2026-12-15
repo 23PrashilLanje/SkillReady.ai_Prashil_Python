@@ -149,3 +149,6 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 numbers = [10,20,30,40,50]
 numbers.append(60)
 print(numbers)
+
+numbers.extend([70,80])
+print(numbers)
