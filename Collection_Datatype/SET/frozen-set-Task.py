@@ -72,5 +72,6 @@
 
 # 10.	Try to access an element using an index. Observe and explain the error.
 
-num = frozenset([10,20,30,40])
-print(num[1]) # TypeError: 'frozenset' object is not subscriptable
+# num = frozenset([10,20,30,40])
+# print(num[1]) # TypeError: 'frozenset' object is not subscriptable
+

@@ -135,10 +135,17 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 # # [10, 20, 10, 20, 10, 20]
 
 # 5. enumerate() – Get both index and value
-numbers = [10,20,30,40]
-for index,value in enumerate(numbers):
-    print(index,value)
+# numbers = [10,20,30,40]
+# for index,value in enumerate(numbers):
+#     print(index,value)
 # 0 10
 # 1 20
 # 2 30
 # 3 40
+
+
+# # LIST PRACTICE GPT TASK 1 - BASIC OPERATION # #
+
+numbers = [10,20,30,40,50]
+numbers.append(60)
+print(numbers)
