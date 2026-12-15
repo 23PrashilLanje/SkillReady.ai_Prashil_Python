@@ -146,15 +146,28 @@ numbers = [10, 20, 30, 40, 50, 20, 30]
 
 # # LIST PRACTICE GPT TASK 1 - BASIC OPERATION # #
 
-numbers = [10,20,30,40,50]
-numbers.append(60)
-print(numbers)
+# numbers = [10,20,30,40,50]
+# numbers.append(60)
+# print(numbers)
 
-numbers.extend([70,80])
-print(numbers)
+# numbers.extend([70,80])
+# print(numbers)
 
-numbers.insert(2,100)
-print(numbers)
+# numbers.insert(2,100)
+# print(numbers)
 
-numbers.remove(30)
-print(numbers)
+# numbers.remove(30)
+# print(numbers)
+
+# # LIST PRACTICE GPT TASK 2 - BASIC OPERATION # #
+
+numbers = [10, 20, 30, 20, 40, 20, 50, 30]
+
+# 1. Find length of list
+# 2. Count how many times 20 appears
+# 3. Find first index of 30
+# 4. Check whether 100 exists
+# 5. Find largest and smallest numbers
+# 6. Calculate total sum
+
+print(len(numbers)) # 8
