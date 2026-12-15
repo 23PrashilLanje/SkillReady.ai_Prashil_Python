@@ -155,3 +155,6 @@ print(numbers)
 
 numbers.insert(2,100)
 print(numbers)
+
+numbers.remove(30)
+print(numbers)
