@@ -200,3 +200,14 @@ for i in numbers:
 
 print("largest :", largest)
 print("smallest :", smallest)
+
+# Calculate sum using a loop:
+
+numbers = [10, 20, 30, 20, 40, 20, 50, 30]
+
+total = 0
+for i in numbers:
+    total += i
+    # total = total + i
+
+print("Total: ",total)
