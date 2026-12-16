@@ -182,3 +182,21 @@ print(smallest)  # 10
 
 total = sum(numbers)
 print("Total" , total)
+
+# Find largest and smallest using a loop:
+
+numbers = [10, 20, 30, 20, 40, 20, 50, 30]
+
+largest = numbers[0]
+smallest = numbers[0]
+
+for i in numbers:
+
+    if i > largest:
+        largest = i
+
+    if i < smallest:
+        smallest = i
+
+print("largest :", largest)
+print("smallest :", smallest)
