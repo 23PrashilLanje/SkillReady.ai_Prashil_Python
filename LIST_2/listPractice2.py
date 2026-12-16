@@ -180,3 +180,5 @@ smallest = min(numbers)
 print(largest)  # 50
 print(smallest)  # 10
 
+total = sum(numbers)
+print("Total" , total)
