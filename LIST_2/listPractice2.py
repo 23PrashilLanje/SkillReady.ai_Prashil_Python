@@ -175,4 +175,8 @@ print(numbers.count(20)) # 3
 print(numbers.index(30)) # 2
 print(100 in numbers)  # False
 
+largest = max(numbers)
+smallest = min(numbers)
+print(largest)  # 50
+print(smallest)  # 10
 
