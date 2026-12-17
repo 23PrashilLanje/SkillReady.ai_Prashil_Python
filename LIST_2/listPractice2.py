@@ -214,19 +214,28 @@ numbers = [10, 20, 30, 20, 40, 20, 50, 30]
 
 
 #Find the largest and smallest numbers.
-a = [15, 45, 12, 89, 23]
-print(min(a))  # 12
-print(max(a))  # 89
+# a = [15, 45, 12, 89, 23]
+# print(min(a))  # 12
+# print(max(a))  # 89
 
-smallest = a[0]
-largest = a[0]
+# smallest = a[0]
+# largest = a[0]
 
-for i in a:
-    if i > largest:
-        largest = i
+# for i in a:
+#     if i > largest:
+#         largest = i
 
-    if i < smallest:
-        smallest = i
+#     if i < smallest:
+#         smallest = i
 
-print("largest:" , largest)
-print("smallest:", smallest)
+# print("largest:" , largest)
+# print("smallest:", smallest)
+
+
+#Question 2. Find the total sum.
+b = [10, 20, 30, 40]
+sum = 0
+
+for i in b:
+    sum += i
+print("sum:", sum)
