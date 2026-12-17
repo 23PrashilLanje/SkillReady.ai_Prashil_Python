@@ -170,44 +170,49 @@ numbers = [10, 20, 30, 20, 40, 20, 50, 30]
 # 5. Find largest and smallest numbers
 # 6. Calculate total sum
 
-print(len(numbers)) # 8
-print(numbers.count(20)) # 3
-print(numbers.index(30)) # 2
-print(100 in numbers)  # False
+# print(len(numbers)) # 8
+# print(numbers.count(20)) # 3
+# print(numbers.index(30)) # 2
+# print(100 in numbers)  # False
 
-largest = max(numbers)
-smallest = min(numbers)
-print(largest)  # 50
-print(smallest)  # 10
+# largest = max(numbers)
+# smallest = min(numbers)
+# print(largest)  # 50
+# print(smallest)  # 10
 
-total = sum(numbers)
-print("Total" , total)
+# total = sum(numbers)
+# print("Total" , total)
 
 # Find largest and smallest using a loop:
 
-numbers = [10, 20, 30, 20, 40, 20, 50, 30]
+# numbers = [10, 20, 30, 20, 40, 20, 50, 30]
 
-largest = numbers[0]
-smallest = numbers[0]
+# largest = numbers[0]
+# smallest = numbers[0]
 
-for i in numbers:
+# for i in numbers:
 
-    if i > largest:
-        largest = i
+#     if i > largest:
+#         largest = i
 
-    if i < smallest:
-        smallest = i
+#     if i < smallest:
+#         smallest = i
 
-print("largest :", largest)
-print("smallest :", smallest)
+# print("largest :", largest)
+# print("smallest :", smallest)
 
 # Calculate sum using a loop:
 
-numbers = [10, 20, 30, 20, 40, 20, 50, 30]
+# numbers = [10, 20, 30, 20, 40, 20, 50, 30]
 
-total = 0
-for i in numbers:
-    total += i
-    # total = total + i
+# total = 0
+# for i in numbers:
+#     total += i
+#     # total = total + i
 
-print("Total: ",total)
+# print("Total: ",total)
+
+
+#Find the largest and smallest numbers.
+a = [15, 45, 12, 89, 23]
+print(min(a))  # 12
