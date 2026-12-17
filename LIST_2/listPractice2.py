@@ -233,9 +233,19 @@ numbers = [10, 20, 30, 20, 40, 20, 50, 30]
 
 
 #Question 2. Find the total sum.
-b = [10, 20, 30, 40]
-sum = 0
+# b = [10, 20, 30, 40]
+# sum = 0
 
-for i in b:
-    sum += i
-print("sum:", sum)
+# for i in b:
+#     sum += i
+# print("sum:", sum)
+
+
+
+
+
+
+
+
+
+
