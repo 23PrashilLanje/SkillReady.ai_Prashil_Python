@@ -13,6 +13,11 @@
 # Task 2 – Print only even numbers
 numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 
+# for i in numbers:
+#     if i % 2 == 0:
+#         print("even :", i)
+
+# Task 3 – Print only odd numbers
 for i in numbers:
-    if i % 2 == 0:
-        print("even :", i)
+    if i % 2 != 0:
+        print("No odd numbers found :", i)
