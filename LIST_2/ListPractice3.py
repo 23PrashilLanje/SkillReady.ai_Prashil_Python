@@ -23,14 +23,27 @@ numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 #         print("No odd numbers found :", i)
 
 
-numbers = [10, 20, 30, 40, 50, 20, 30, 60]
+# numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 
-found = False
+# found = False
+
+# for i in numbers:
+#     if i % 2 != 0:
+#         print("Odd:", i)
+#         found = True
+
+# if found == False:
+#     print("No odd numbers found")
+
+
+# Task 4: Count how many even numbers and odd numbers are present.
+
+numbers = [10, 15, 20, 25, 30, 35]
+
+even = [numbers]
+odd = [numbers]
 
 for i in numbers:
-    if i % 2 != 0:
-        print("Odd:", i)
-        found = True
-
-if found == False:
-    print("No odd numbers found")
+    if i % 2 == 0:
+        print("even",i)
+        even = i
