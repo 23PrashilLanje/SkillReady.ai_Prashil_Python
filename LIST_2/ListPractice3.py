@@ -40,10 +40,15 @@ numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 
 numbers = [10, 15, 20, 25, 30, 35]
 
-even = [numbers]
-odd = [numbers]
+even = 0
+odd = 0
 
 for i in numbers:
     if i % 2 == 0:
-        print("even",i)
-        even = i
+        even = even + 1
+
+    if i % 2 != 0:
+        odd = odd + 1
+
+print("even" , even)
+print("odd", odd)
