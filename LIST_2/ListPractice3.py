@@ -56,22 +56,34 @@ numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 
 # next task same as above
 
-numbers = [12, 17, 22, 31, 44, 51, 60, 73]
+# numbers = [12, 17, 22, 31, 44, 51, 60, 73]
 
-# 1. Count even numbers
-# 2. Count odd numbers
-# 3. Print both counts
+# # 1. Count even numbers
+# # 2. Count odd numbers
+# # 3. Print both counts
 
-even = 0
-odd = 0
+# even = 0
+# odd = 0
 
-for i in numbers:
-    if i % 2 == 0:
-        even = even + 1
+# for i in numbers:
+#     if i % 2 == 0:
+#         even = even + 1
 
-    if i % 2 != 0:
-        odd = odd + 1
+#     if i % 2 != 0:
+#         odd = odd + 1
 
-print("even count" , even)
-print("odd count" , odd)
-print(even + odd)
+# print("even count" , even) # 4
+# print("odd count" , odd)   # 4
+# print(even + odd)   # 8
+
+
+
+# Next challenge – Task 5: Find duplicate elements
+
+numbers = [10, 20, 30, 20, 40, 50, 30, 60]
+
+for i in range(len(numbers)):
+    for j in range(i + 1 , len(numbers)):
+        if numbers[i] == numbers[j]:
+            print("Duplicatec:",numbers[i])
+            break
