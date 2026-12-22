@@ -52,3 +52,4 @@ for i in numbers:
 
 print("even" , even)
 print("odd", odd)
+print(even + odd)
