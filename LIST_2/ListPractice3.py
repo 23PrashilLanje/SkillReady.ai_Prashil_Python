@@ -134,3 +134,16 @@ for i in range(len(numbers)):
             # Duplicate: 20
             # Duplicate: 30
 
+### ex
+
+numbers = [5, 5, 10, 10, 15, 15]
+
+last_duplicate = None
+
+for i in range(len(numbers)):
+    for j in range(i + 1, len(numbers)):
+        if numbers[i] == numbers[j]:
+            if last_duplicate != numbers[i]:
+                print(numbers[i])
+                last_duplicate = numbers[i]
+            break
