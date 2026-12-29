@@ -92,4 +92,4 @@ numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 numbers = [10,20,30,40]
 
 for i in range(len(numbers)):
-    print(i)
+    print(i, numbers[i])
