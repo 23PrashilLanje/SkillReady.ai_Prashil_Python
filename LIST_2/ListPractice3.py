@@ -93,15 +93,24 @@ numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 
 # another exampe for findout duplicate
 
-numbers = [10,20,20,20]
+# numbers = [10,20,20,20]
+
+# for i in range(len(numbers)):
+#     for j in range(i + 1 , len(numbers)):
+#         if numbers[i] == numbers[j]:
+#             print("Duplicate :" , numbers[i])
+#             # without break output is this
+#             # Duplicate : 20
+#             # Duplicate : 20
+#             # Duplicate : 20
+#             break
+
+
+# another example
+numbers = [10, 20, 20, 20, 40, 50, 30, 30]
 
 for i in range(len(numbers)):
-    for j in range(i + 1 , len(numbers)):
+    for j in range(i + 1, len(numbers)):
         if numbers[i] == numbers[j]:
-            print("Duplicate :" , numbers[i])
-            # without break output is this
-            # Duplicate : 20
-            # Duplicate : 20
-            # Duplicate : 20
+            print("Duplicate:" , numbers[i])
             break
-        
