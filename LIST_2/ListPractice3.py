@@ -80,10 +80,16 @@ numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 
 # Next challenge – Task 5: Find duplicate elements
 
-numbers = [10, 20, 30, 20, 40, 50, 30, 60]
+# numbers = [10, 20, 30, 20, 40, 50, 30, 60]
+
+# for i in range(len(numbers)):
+#     for j in range(i + 1 , len(numbers)):
+#         if numbers[i] == numbers[j]:
+#             print("Duplicate:",numbers[i])
+#             break
+
+
+numbers = [10,20,30,40]
 
 for i in range(len(numbers)):
-    for j in range(i + 1 , len(numbers)):
-        if numbers[i] == numbers[j]:
-            print("Duplicate:",numbers[i])
-            break
+    print(i)
