@@ -107,10 +107,30 @@ numbers = [10, 20, 30, 40, 50, 20, 30, 60]
 
 
 # another example
+# numbers = [10, 20, 20, 20, 40, 50, 30, 30]
+
+# for i in range(len(numbers)):
+#     for j in range(i + 1, len(numbers)):
+#         if numbers[i] == numbers[j]:
+#             print("Duplicate:" , numbers[i])
+#             break
+#         # Duplicate: 20
+#         # Duplicate: 20
+#         # Duplicate: 30
+
+ # but we want to print the duplicate only one time
+
 numbers = [10, 20, 20, 20, 40, 50, 30, 30]
 
+already_print = False
+
 for i in range(len(numbers)):
-    for j in range(i + 1, len(numbers)):
+    for j in range(i + 1 , len(numbers)):
         if numbers[i] == numbers[j]:
-            print("Duplicate:" , numbers[i])
-            break
+            if already_print != numbers[i]:
+                print("Duplicate:" , numbers[i])
+                already_print = numbers[i]
+                break
+            # Duplicate: 20
+            # Duplicate: 30
+
