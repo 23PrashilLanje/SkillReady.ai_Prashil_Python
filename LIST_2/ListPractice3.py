@@ -103,3 +103,5 @@ for i in range(len(numbers)):
             # Duplicate : 20
             # Duplicate : 20
             # Duplicate : 20
+            break
+        
